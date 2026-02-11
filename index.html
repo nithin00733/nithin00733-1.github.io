@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Nithin Portfolio</title>
+
+    <style>
+        /* Smooth scrolling */
+        html {
+            scroll-behavior: smooth;
+        }
+
+        /* Body style */
+        body {
+            background: linear-gradient(135deg, #74ABE2, #5563DE);
+            font-family: Arial, sans-serif;
+            text-align: center;
+            min-height: 100vh;
+            color: white;
+        }
+
+        /* Navigation bar */
+        .navbar {
+            background-color: black;
+            padding: 10px;
+            position: sticky;
+            top: 0;
+        }
+
+        .navbar a {
+            color: white;
+            margin: 10px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .navbar a:hover {
+            color: yellow;
+        }
+
+        /* Main heading */
+        h1 {
+            color: white;
+            margin-top: 20px;
+        }
+
+        /* Profile image */
+        img {
+            width: 200px;
+            border-radius: 50%;
+            border: 4px solid black;
+            display: block;
+            margin: 10px auto;
+        }
+
+        /* Cards */
+        .card {
+            background-color: white;
+            padding: 30px;
+            width: 350px;
+            border: 2px solid black;
+            margin: 20px auto;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+            border-radius: 15px;
+            color: black;
+            animation: fadeIn 1s ease;
+        }
+
+        /* Animation */
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* Buttons */
+        button {
+            padding: 12px 25px;
+            background: linear-gradient(45deg, red, orange);
+            color: white;
+            border: none;
+            border-radius: 30px;
+            cursor: pointer;
+            font-size: 15px;
+            transition: 0.3s;
+        }
+
+        button:hover {
+           transform: scale(1.2);
+            background: linear-gradient(45deg, purple, blue);
+        }
+
+        /* Footer */
+        .footer {
+            margin-top: 30px;
+            padding: 10px;
+            background-color: black;
+            color: white;
+            text-align: center;
+        }
+
+        /* Mobile responsive */
+        @media (max-width: 600px) {
+            .card {
+                width: 90%;
+            }
+            img {
+                width: 120px;
+            }
+            button {
+                width: 80%;
+            }
+        }
+        html {
+            scroll-behavior: smooth;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <div class="navbar">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+    </div>
+
+    <!-- Home -->
+     <div id="home" >
+        <h1 >Nithin's Portfolio</h1>
+        <img src="img.jpg" alt="Nithin Photo">
+        <h2>Welcome to My Portfolio</h2>
+        <p>I am Nithin, a future WEB Developer 🚀</p>
+
+     </div>
+    
+
+    <!-- About -->
+    <div class="card" id="about">
+        <h2>About Me</h2>
+        <p>Username: Nithin_dev</p>
+        <button onclick="showName()">Show my Name</button>
+        <button onclick="showAge()">Show My Age</button>
+
+    <script>
+    function showAge() {
+        alert("I am 17 years old");
+        }
+    </script>
+    <script>
+    function showName() {
+        alert("I am Nithin");
+        }
+    </script>
+        
+        <p>Hobby: Coding</p>
+    </div>
+
+    <!-- Skills -->
+    <div class="card" id="skills">
+        <h2>My Skills</h2>
+        <div class="skills-box">
+            <span>HTML</span>
+            <span>CSS</span>
+            <span>JavaScript</span>
+        </div>
+    </div>
+    <div class="card">
+        <h2>My Projects</h2>
+        <p>1. My Portfolio Website</p>
+        <p>2. Coming Soon...</p>
+    </div>
+    <p id="msg">Hello,I am Nithin</p>
+    <button onclick="changemsg()">Change Message</button>
+    <script>
+        function changemsg() {
+            document.getElementById("msg").innerHTML = "I am learning JavaScript 😎";
+        }
+    </script>
+
+    <!-- Goal -->
+    <div class="card">
+        <h2>My Goal</h2>
+        <p>My dream is to become a Full Stack Web Developer and build amazing websites 💻🔥</p>
+    </div>
+        <p id="demo">I am learning coding</p>
+        <button onclick="changeText()">Click Me</button>
+
+    <script>
+    function changeText() {
+
+        document.getElementById("demo").innerHTML = "I am Future Full Stack Developer 🚀";
+    }
+        
+    </script>
+
+    <button onclick="changeColor()">Dark Mode</button>
+
+    <script>
+    function changeColor() {
+        document.body.style.background ="black"
+
+        document.body.style.color = "white"
+        }
+    </script>
+    
+   <button onclick="changeColor1()">Blue</button>
+
+   
+    <!-- Contact -->
+    <div class="card" id="contact">
+        <h2>Contact Me</h2>
+        <p>Email: r.nithin2304@gmail.com</p>
+
+        <button onclick="window.open('https://instagram.com/trippy.__boy.___')">
+            My Instagram
+        </button>
+
+        <button onclick="window.open('https://wa.me/917397257543')">
+            WhatsApp Me
+        </button>
+    </div>
+
+    <!-- Footer -->
+    <div class="footer">
+        <p>© 2026 Nithin | Future Full Stack Developer 🚀</p>
+    </div>
+    <script>
+        alert("Welcome to Nithin's Portfolio!");
+    </script>
+
+</body>
+</html>
